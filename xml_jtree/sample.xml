@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<library>
+  <book>
+    <title>Война и мир</title>
+    <author>Лев Толстой</author>
+  </book>
+  <book>
+    <title>Евгений Онегин</title>
+    <author>Александр Пушкин</author>
+    <available/>
+  </book>
+</library>
